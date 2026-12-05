@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Match-3</title>
+	<link rel="stylesheet" type="text/css" href="main1.css">
+	<style>
+		html, body {
+			height: 100%;
+			margin: 0;
+			overflow: hidden;
+			background: #123C44;
+		}
+		/* The game measures #container to size the board.
+		   Keep it square-ish and leave room for the score and bonus rows. */
+		#container {
+			width: min(calc(100vw - 14px), calc(100vh - 168px)) !important;
+			max-width: none !important;
+			margin: 0 auto !important;
+			padding: 0 !important;
+			background: #123C44 !important;
+		}
+		.scores_block, .purpose_block {
+			font: 600 13px/1.2 "Segoe UI", system-ui, sans-serif;
+			align-items: center;
+			justify-content: center;
+		}
+		.bonuses_block {
+			padding: 2px 5px 4px;
+		}
+		.bonus {
+			width: 16%;
+			height: 54px;
+			min-height: 0;
+			background-size: contain;
+			background-repeat: no-repeat;
+			background-position: center;
+		}
+		.flip { display: none; }
+	</style>
+</head>
+<body>
+	<div id="container"></div>
+	<script src="jquery.min.js"></script>
+	<script src="main1.js"></script>
+</body>
+</html>

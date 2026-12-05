@@ -1,0 +1,36 @@
+/* body {
+  overflow: hidden !important;
+} */
+#container {
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  flex-wrap: wrap;
+}
+
+.scores_block, .purpose_block {
+  box-sizing: border-box;
+  color: #fff;
+  width: 50%;
+  display: flex;
+  padding: 5px;
+}
+
+.bonuses_block {
+  box-sizing: border-box;
+  color: #fff;
+  width: 100%;
+  display: flex;
+  padding: 5px;
+  justify-content: center;
+  align-items: center;
+}
+
+.bonus {
+  width: 14%;
+  min-height: 110px;
+  background-size: cover;
+}
+.selected_bonus {
+  border: 2px solid #fff;
+}
